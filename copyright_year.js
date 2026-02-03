@@ -1,4 +1,4 @@
-const currentYear = 2025;
+const currentYear = 2026;
 
 
 const currentYear2 = String(currentYear).slice(-2);
