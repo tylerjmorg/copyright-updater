@@ -12,7 +12,7 @@ I've had a hard time finding a simple way to update copyright footers for my web
 - Create both static and dynamic years and year ranges.
 - Reduce reliance on `id` attributes.
 - Reduce data collection when retrieving the current year for users.
-- Minimal updating of the file (one string change per year).
+- Minimal updating of the file (one line change per year).
 - Simple syntax when setting up copyright years.
 
 ## Year Types
@@ -51,11 +51,17 @@ Add both `data-copyright-year="YYYY"` and `data-copyright-endyear="YYYY"` to any
 
 ## Little Tip
 
-The `data-copyright-year` and `data-copyright-endyear` are string values if you need to add lettering to the years. If for whatever reason you need BC or AD, you can totally do so. Or you can switch the years to two digits. To each their own!
+The `data-copyright-year` and `data-copyright-endyear` are string values if you need to add lettering to the years. If for whatever reason you need BCE, CE, BC, or AD, you can totally do so. Or you can switch the years to two digits. To each their own!
 
 ## Maintenance
 
-Update the `currentYear` value in `current_year.json` once a year. It must be a four-digit integer; invalid values are rejected and copyright elements are left unchanged. Keep `current_year.json` alongside `copyright_year.js`.
+Update the `currentYear` value in `current_year.json` once a year. It must be a four-digit integer between 1000 and 9999; invalid values are rejected and copyright elements are left unchanged. Keep `current_year.json` alongside `copyright_year.js`.
+
+## What's New
+`copyright_year.js` can now be a static file. You can set an integrity attribute to use safely on other sites! Here are the SHAs for the current file:
+* `sha256-ayu0aBNTnaqE047YmQ+mSllr1MWZsK6Lcuvb+Kl7PME=`
+* `sha384-i/s39jRJx4nJFTP8fUZ9/DFMmbGCkTRepMuuyzOREl0bGX8/S2rcWsg6DV8F3GG/`
+* `sha512-a3RAJNPVKR1AU20cc5wjswfitjOBcBdlzmvmnSPnc4qAEawlWY8v8iaW7hFSX2FPeovo4BPywlT7OyzzB7wfgA==`
 
 ## Issues or Suggestions
 
